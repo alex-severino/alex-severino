@@ -1,7 +1,7 @@
 # Hi, I'm Alex 👋
  
-**Senior Technical Product Manager | AI & 0-to-1 Products | Hands-On Product Builder**  
-Platforms, APIs, Agentic AI & AI-Enabled Products · B2B & B2C · London, UK
+**Senior Technical Product Manager**  
+Agentic AI & RAG · Platforms & APIs · B2B & B2C · London, UK
  
 I work at the intersection of **product strategy, technology and AI**.
  
@@ -18,6 +18,8 @@ I don't just define what should be built. I prototype, experiment, write code an
 Independent brand, design and digital product consultancy. I lead product discovery, commercial validation, technical implementation and delivery, including hands-on development and shipping production software.
 
 Designed, built and tested a **tool-calling AI preflight agent** using live OpenAI APIs, combining deterministic validation, evidence-based recommendations and human-review safeguards.
+
+Built **Vivian**, Giclée Club's AI companion: tool-calling within call limits and a time budget, hybrid semantic + BM25 retrieval, sentence-level citation checks and execution traces. Evaluated with automated and AI-judge test suites, including controlled runs with retrieval on and off.
 
 **[Digitangels website](https://digitangels.com)**
  
@@ -64,7 +66,7 @@ Owned product vision and roadmap for a white-label fine art printing platform, a
  
 **How I build today**
 - **Modern web:** TypeScript, JavaScript, React, Next.js, Node.js and Tailwind CSS.
-- **AI agents:** live OpenAI API integrations, multi-step tool calling, structured outputs, deterministic validation, bounded execution and human-review safeguards.
+- **AI agents & retrieval:** live OpenAI API integrations, multi-step tool calling, hybrid semantic and keyword (BM25) retrieval, citation checks, execution traces, evaluation suites and human-review safeguards.
 - **AI-native development:** Claude Code, Codex and Cursor for prototyping, implementation, testing and iteration.
 - **Games & interactive products:** Unity, C# and Firebase integration, from prototyping and gameplay systems through testing and commercial release.
 - **Development & delivery:** Git, GitHub, Vercel, automated testing and deployment workflows.
@@ -84,4 +86,3 @@ I believe the most valuable product managers understand both **why something sho
 ---
  
 📍 London, UK · [LinkedIn](https://www.linkedin.com/in/alexseverinowork/)
- 
