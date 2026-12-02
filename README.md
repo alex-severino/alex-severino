@@ -66,6 +66,7 @@ Owned product vision and roadmap for a white-label fine art printing platform, a
  
 **How I build today**
 - **Modern web:** TypeScript, JavaScript, React, Next.js, Node.js and Tailwind CSS.
+- **Mobile:** React Native and Expo, with iOS builds released through TestFlight and an API on Vercel.
 - **AI agents & retrieval:** live OpenAI API integrations, multi-step tool calling, hybrid semantic and keyword (BM25) retrieval, citation checks, execution traces, evaluation suites and human-review safeguards.
 - **AI-native development:** Claude Code, Codex and Cursor for prototyping, implementation, testing and iteration.
 - **Games & interactive products:** Unity, C# and Firebase integration, from prototyping and gameplay systems through testing and commercial release.
