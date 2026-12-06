@@ -23,6 +23,8 @@ Designed, built and tested a **tool-calling AI preflight agent** using live Open
  
 ### 🔬 Vivian AI Research
 
+[Browse the experiments, benchmarks and final reports](https://github.com/alex-severino/vivian-ai-research)
+
 I built **Vivian**, Giclée Club’s AI companion for art discovery and fine-art printing. It uses hybrid semantic and BM25 search, bounded tool calls, citation checks and execution traces. I used Vivian as the basis for three experiments on when extra model calls and orchestration improve results.
 
 - **Retrieval and reranking.** Compared keyword, semantic and hybrid retrieval, cross-encoder reranking and abstention policies on a human-reviewed benchmark.
