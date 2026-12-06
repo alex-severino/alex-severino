@@ -19,10 +19,16 @@ Independent brand, design and digital product consultancy. I lead product discov
 
 Designed, built and tested a **tool-calling AI preflight agent** using live OpenAI APIs, combining deterministic validation, evidence-based recommendations and human-review safeguards.
 
-Built **Vivian**, Giclée Club's AI companion: tool-calling within call limits and a time budget, hybrid semantic + BM25 retrieval, sentence-level citation checks and execution traces. Evaluated with automated and AI-judge test suites, including controlled runs with retrieval on and off.
-
 **[Digitangels website](https://digitangels.com)**
  
+### 🔬 Vivian AI Research
+
+I built **Vivian**, Giclée Club’s AI companion for art discovery and fine-art printing. It uses hybrid semantic and BM25 search, bounded tool calls, citation checks and execution traces. I used Vivian as the basis for three experiments on when extra model calls and orchestration improve results.
+
+- **Retrieval and reranking.** Compared keyword, semantic and hybrid retrieval, cross-encoder reranking and abstention policies on a human-reviewed benchmark.
+- **Claim-level citation verification.** Tested whether cited passages supported individual claims. Filtering removed both unsupported units in a six-answer evaluation and also removed 9 of 24 supported units.
+- **Agent orchestration.** Compared standard RAG, deterministic workflows, model-driven agents and a hybrid. All four scored 5/8 on the strict held-out rubric, with known scorer limitations. The model-driven agent cost 2.3× as much per run on average as standard RAG, so I recommended the simpler path for routine queries.
+
 ### 🎮 Dvor: from concept to commercial release
  
 **Unity · C# · AI-Assisted Development · PC & Console**
