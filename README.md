@@ -1,7 +1,7 @@
 # Hi, I'm Alex 👋
  
 **Senior Technical Product Manager**  
-Agentic AI & RAG · Platforms & APIs · B2B & B2C · London, UK
+Agentic AI Systems · Retrieval, Orchestration & Evaluation · Platforms & APIs · 0-to-1 Products · B2B & B2C · London, UK
  
 I work at the intersection of **product strategy, technology and AI**.
  
