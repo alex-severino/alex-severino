@@ -1,13 +1,13 @@
 # Hi, I'm Alex 👋
  
 **Senior Technical Product Manager**  
-Agentic AI Systems · Retrieval, Orchestration & Evaluation · Platforms & APIs · 0-to-1 Products · B2B & B2C · London, UK
+Hands-on Agentic AI & ML Systems · Retrieval, Orchestration & Evaluation · Platforms & APIs · B2B & B2C · London, UK
  
 I work at the intersection of **product strategy, technology and AI**.
  
 My background spans complex B2B platforms, APIs, SDKs and data-intensive products, alongside hands-on building of consumer applications and digital experiences.
  
-I don't just define what should be built. I prototype, experiment, write code and ship software, using AI agents and AI-assisted development to accelerate the process.
+I don't just define what should be built. I design, build and evaluate AI systems myself: retrieval, tool-using agents and verification, measured on frozen held-out benchmarks so that every added model call has to earn its place in quality, latency and cost.
  
 ## 🚀 Featured projects
 
@@ -27,8 +27,8 @@ Designed, built and tested a **tool-calling AI preflight agent** using live Open
 
 I built **Vivian**, Giclée Club’s AI companion for art discovery and fine-art printing. It uses hybrid semantic and BM25 search, bounded tool calls, citation checks and execution traces. I used Vivian as the basis for three experiments on when extra model calls and orchestration improve results.
 
-- **Retrieval and reranking.** Compared keyword, semantic and hybrid retrieval, cross-encoder reranking and abstention policies on a human-reviewed benchmark.
-- **Claim-level citation verification.** Tested whether cited passages supported individual claims. Filtering removed both unsupported units in a six-answer evaluation and also removed 9 of 24 supported units.
+- **Retrieval and reranking.** Compared keyword, semantic and hybrid retrieval, cross-encoder reranking, query rewriting and abstention policies on a human-reviewed benchmark. Reranking lifted held-out Recall@5 from 0.78 to 0.84 but roughly doubled latency and refused answerable questions, so production kept hybrid search.
+- **Claim-level citation verification.** Tested whether cited passages supported individual claims, comparing a deterministic citation check, a local NLI model and an LLM judge (11/12 vs 6/12 on held-out claims). Filtering removed both unsupported units in a six-answer evaluation and also removed 9 of 24 supported units.
 - **Agent orchestration.** Compared standard RAG, deterministic workflows, model-driven agents and a hybrid. All four scored 5/8 on the strict held-out rubric, with known scorer limitations. The model-driven agent cost 2.3× as much per run on average as standard RAG, so I recommended the simpler path for routine queries.
 
 ### 🎮 Dvor: from concept to commercial release
@@ -76,6 +76,7 @@ Owned product vision and roadmap for a white-label fine art printing platform, a
 - **Modern web:** TypeScript, JavaScript, React, Next.js, Node.js and Tailwind CSS.
 - **Mobile:** React Native and Expo, with iOS builds released through TestFlight and an API on Vercel.
 - **AI agents & retrieval:** live OpenAI API integrations, multi-step tool calling, hybrid semantic and keyword (BM25) retrieval, citation checks, execution traces, evaluation suites and human-review safeguards.
+- **ML models in products:** embeddings, cross-encoder reranking, NLI and LLM-as-judge verification; OpenCV and CLIP in artwork preflight. Evaluated with Recall@k, MRR, nDCG, held-out sets and human-reviewed labels.
 - **AI-native development:** Claude Code, Codex and Cursor for prototyping, implementation, testing and iteration.
 - **Games & interactive products:** Unity, C# and Firebase integration, from prototyping and gameplay systems through testing and commercial release.
 - **Development & delivery:** Git, GitHub, Vercel, automated testing and deployment workflows.
