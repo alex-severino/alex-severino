@@ -31,6 +31,16 @@ I built **Vivian**, Giclée Club’s AI companion for art discovery and fine-art
 - **Claim-level citation verification.** Tested whether cited passages supported individual claims, comparing a deterministic citation check, a local NLI model and an LLM judge (11/12 vs 6/12 on held-out claims). Filtering removed both unsupported units in a six-answer evaluation and also removed 9 of 24 supported units.
 - **Agent orchestration.** Compared standard RAG, deterministic workflows, model-driven agents and a hybrid. All four scored 5/8 on the strict held-out rubric, with known scorer limitations. The model-driven agent cost 2.3× as much per run on average as standard RAG, so I recommended the simpler path for routine queries.
 
+### 📡 Radar AI: AI research & product intelligence
+
+**AI Intelligence · Data Ingestion · Relevance Ranking · Expo & Supabase**
+
+A personal intelligence app designed to track AI and ML research, emerging technologies and product developments without information overload. The current implementation collects excerpts and links from 19 public sources, ranks relevant developments and maintains a searchable archive. Weekly briefings and optional AI analysis are designed around evidence assessment, product implications and explicit spending limits.
+
+Built with Expo, React Native, TypeScript and Supabase. iOS App Store release planned; currently in development.
+
+*Source repository is private.*
+
 ### 🎮 Dvor: from concept to commercial release
  
 **Unity · C# · AI-Assisted Development · PC & Console**
