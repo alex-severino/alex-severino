@@ -115,36 +115,12 @@ I want to work on technically demanding systems where **product strategy, engine
  
 📍 London, UK · [LinkedIn](https://www.linkedin.com/in/alexseverinowork/)
 
-## 💬 Recommendations
+## 💬 Testimonials
 
-Recommendations received on LinkedIn from former colleagues and leaders. Expand each entry to read the full testimonial.
+Testimonials from former colleagues and leaders on LinkedIn.
 
-<details>
-<summary><strong>Miguel Pinto</strong> — Lead UX/UI Designer at Kwalee</summary>
+### [Pedro Caria](https://www.linkedin.com/in/pedro-caria-85353913/)
 
-**[Miguel Pinto](https://www.linkedin.com/in/miguel-pinto-9a70033b0/)**  
-Lead UX/UI Designer @ Kwalee  
-*December 2, 2026, Miguel worked with Alex on the same team*
-
-> I had the pleasure of working closely with Alex Severino, and I can state with certainty that he is an exceptional Product Manager. I always felt a strong sense of alignment with him as a UX/UI designer because he understands how to set a clear strategic direction while honoring and appreciating the design process. Above all, he has a strong sense of integrity, a strong bond with his team, and a degree of emotional intelligence that uplifts everyone around him. An exceptional colleague and professional.
-
-</details>
-
-<details>
-<summary><strong>Harry Lang</strong> — Managing Director, The Oxford AI School</summary>
-
-**[Harry Lang](https://www.linkedin.com/in/mrharrylang/)**  
-Managing Director at The Oxford AI School | 4 x Author | Top 25 Marketing Influencer | Conference Speaker | 100+ Marketing Articles | Marketing Unfiltered Newsletter  
-*December 1, 2026, Harry was senior to Alex but didn’t manage Alex directly*
-
-> Alex was an extremely capable product manager at Kwalee while I worked there. He led product management for the Almada project, Kwalee's proprietary ad mediation platform, and managed and communicated extremely effectively. He's a thorough and personable professional.
-
-</details>
-
-<details>
-<summary><strong>Pedro Caria</strong> — VP of R&amp;D</summary>
-
-**[Pedro Caria](https://www.linkedin.com/in/pedro-caria-85353913/)**  
 VP of R&D  
 *November 26, 2026, Pedro was senior to Alex but didn’t manage Alex directly*
 
@@ -154,48 +130,22 @@ VP of R&D
 >
 > Alex excelled at bridging the gap between our technical teams and our business stakeholders. He brought clarity, structure, and momentum to a high-stakes environment, ensuring everyone stayed aligned. Any organization looking for a sharp, resilient Technical Product Manager who can handle complex architectures, drive product development, and navigate delicate stakeholder dynamics would be lucky to have him.
 
-</details>
+### [Jon Shaw](https://www.linkedin.com/in/jon-s-8324b112/)
 
-<details>
-<summary><strong>David Giraldo</strong> — Senior Manager of Mobile SDK at Kwalee</summary>
+Transformation Director | PMO & Portfolio Leader | Business Operations | Operating Model Architecture | Strategy‑to‑Execution | Enterprise Delivery Systems | Tech, Gaming, FinTech, Retail  
+*November 16, 2026, Jon managed Alex directly*
 
-**[David Giraldo](https://www.linkedin.com/in/david-giraldo-609682108/)**  
-Senior Manager of Mobile SDK at Kwalee | Leading Innovation in Software Engineering | 10+ Years of Expertise  
-*November 25, 2026, David worked with Alex on the same team*
-
-> I worked with Alex on the same team at Kwalee, where he was Technical Product Manager for Almada — our in-house ad mediation platform — while I led the Mobile SDK side.
+> I worked closely with Alex at Kwalee, where he was responsible for Almada, our in-house advertising mediation platform.
+> Almada was a technically complex product involving APIs, SDKs, multiple advertising networks and numerous stakeholders across engineering and the business. Alex was instrumental in driving its development, translating commercial requirements into product decisions and working closely with engineering teams to bring it all together. 
 >
-> Alex is the rare TPM who is genuinely technical. He didn’t just write tickets and chase status; he sat in the detail with engineering on bidding, waterfalls, second-price auctions, A/B tests, and network integrations (AdMob, Vungle, BidMachine, and others). When we were shipping bid-ad caching and tuning iOS vs Android performance, he was in the threads with clear priorities, prudent rollout decisions, and enough engineering fluency that we never wasted cycles translating product intent into implementation.
+> One of Alex's strengths is his ability to operate at the intersection of product, technology and business. He has a strong technical understanding, is comfortable navigating ambiguity and brings creativity and initiative to complex challenges.
 >
-> What I valued most was how he drove 0→1 platform work under real commercial pressure. Almada had to earn trust against established mediators, and Alex kept the team focused on what moved fill rate, revenue, and stability — without losing sight of delivery quality. He’s collaborative, decisive when it counts, and easy to partner with across SDK, server, QA, and data.
+> He's particularly well suited to environments where products need to be built from the ground up, where there isn't always a clear playbook and where ownership and independent thinking really matter.
 >
-> If you need a hands-on technical product leader for engineering platforms, APIs, or AI-enabled products — especially someone who can go deep with engineers and still own the product outcome — Alex is an outstanding choice. I’d gladly work with him again.
+> I'd happily recommend Alex for senior technical product leadership roles.
 
-</details>
+### [Krishna Kotecha](https://www.linkedin.com/in/krishnakotecha/)
 
-<details>
-<summary><strong>Marios Theodorou</strong> — Data and BI Engineer at Kwalee</summary>
-
-**[Marios Theodorou](https://www.linkedin.com/in/marios-theodorou-31b71a255/)**  
-Data and BI Engineer at Kwalee  
-*November 19, 2026, Marios worked with Alex on the same team*
-
-> I worked with Alex at Kwalee, where we collaborated on Almada, our internal ad mediation platform.
->
-> Alex was very good at bringing clarity and structure to a technically complex product. He took the time to understand the data, the systems involved and the needs of different teams, making sure that requirements and priorities were well understood.
->
-> I particularly appreciated his approach to documentation, data tracking and communication. He was organised, thoughtful and always willing to discuss problems properly before deciding how to move forward.
->
-> He understood the importance of reliable data for product decisions and worked well with both technical and business stakeholders.
->
-> Alex was approachable, knowledgeable and easy to collaborate with. I enjoyed working with him and would happily do so again.
-
-</details>
-
-<details>
-<summary><strong>Krishna Kotecha</strong> — Director at Barclays Investment Bank</summary>
-
-**[Krishna Kotecha](https://www.linkedin.com/in/krishnakotecha/)**  
 Director at Barclays Investment Bank  
 *November 16, 2026, Krishna was senior to Alex but didn’t manage Alex directly*
 
@@ -209,27 +159,28 @@ Director at Barclays Investment Bank
 >
 > I enjoyed working with Alex and would happily do so again.
 
-</details>
+### [Harry Lang](https://www.linkedin.com/in/mrharrylang/)
 
-<details>
-<summary><strong>Alankrith Shankar (MBA)</strong> — Technical Product Leader</summary>
+Managing Director at The Oxford AI School | 4 x Author | Top 25 Marketing Influencer | Conference Speaker | 100+ Marketing Articles | Marketing Unfiltered Newsletter  
+*December 1, 2026, Harry was senior to Alex but didn’t manage Alex directly*
 
-**[Alankrith Shankar (MBA)](https://www.linkedin.com/in/alankrith-shankar/)**  
-Technical Product Leader | AI, Connected Platforms, Data, APIs & Integrations | Product Strategy & Technical Delivery  
-*November 16, 2026, Alankrith worked with Alex on the same team*
+> Alex was an extremely capable product manager at Kwalee while I worked there. He led product management for the Almada project, Kwalee's proprietary ad mediation platform, and managed and communicated extremely effectively. He's a thorough and personable professional.
 
-> I worked closely with Alex at Kwalee as we were both Technical Product Managers for our specific product portfolios. Alex was dealt a difficult hand where he had to keep up with constant advancements of Advertising Technology so that we could vertically integrate the tech stack rather than relying on expensive 3rd parties which were effectively monopolies. Alex’s ability to navigate such a high pressure and high learning curve product area was commendable. 
+### [David Giraldo](https://www.linkedin.com/in/david-giraldo-609682108/)
+
+Senior Manager of Mobile SDK at Kwalee | Leading Innovation in Software Engineering | 10+ Years of Expertise  
+*November 25, 2026, David worked with Alex on the same team*
+
+> I worked with Alex on the same team at Kwalee, where he was Technical Product Manager for Almada — our in-house ad mediation platform — while I led the Mobile SDK side.
 >
-> His ability to navigate the unknowns, undertake effective discovery by visualising end to end current state processes, and linking them to the relevant data sources to bring forth evidence for the business case taught me how grounded he was. This also effectively ensured that the roadmap consistently supported commercially valuable opportunities, making effective trade-offs with senior leaders when securing investment for initiatives. 
+> Alex is the rare TPM who is genuinely technical. He didn’t just write tickets and chase status; he sat in the detail with engineering on bidding, waterfalls, second-price auctions, A/B tests, and network integrations (AdMob, Vungle, BidMachine, and others). When we were shipping bid-ad caching and tuning iOS vs Android performance, he was in the threads with clear priorities, prudent rollout decisions, and enough engineering fluency that we never wasted cycles translating product intent into implementation.
 >
-> He was always someone I could rely on for guidance and mentorship regarding how to resolve product challenges. He is a team mate who I’d always work with again and his entrepreneurial nature will be an asset to any team and business.
+> What I valued most was how he drove 0→1 platform work under real commercial pressure. Almada had to earn trust against established mediators, and Alex kept the team focused on what moved fill rate, revenue, and stability — without losing sight of delivery quality. He’s collaborative, decisive when it counts, and easy to partner with across SDK, server, QA, and data.
+>
+> If you need a hands-on technical product leader for engineering platforms, APIs, or AI-enabled products — especially someone who can go deep with engineers and still own the product outcome — Alex is an outstanding choice. I’d gladly work with him again.
 
-</details>
+### [Rahul Jadhav](https://www.linkedin.com/in/rahul-jadhav/)
 
-<details>
-<summary><strong>Rahul Jadhav</strong> — AI Architect / Solution Architect</summary>
-
-**[Rahul Jadhav](https://www.linkedin.com/in/rahul-jadhav/)**  
 AI Architect | Solution Architect | Python, AWS, Microservices | AWS Certified Solutions Architect | AWS Certified Generative AI Developer | AWS Certified DevOps Professional  
 *November 16, 2026, Rahul worked with Alex on the same team*
 
@@ -241,12 +192,48 @@ AI Architect | Solution Architect | Python, AWS, Microservices | AWS Certified S
 >
 > I appreciated his practical approach and his ability to keep the product moving while respecting the technical realities of the project.
 
-</details>
+### [Alankrith Shankar (MBA)](https://www.linkedin.com/in/alankrith-shankar/)
 
-<details>
-<summary><strong>Cecilia Fadul</strong> — Ad Monetisation</summary>
+Technical Product Leader | AI, Connected Platforms, Data, APIs & Integrations | Product Strategy & Technical Delivery  
+*November 16, 2026, Alankrith worked with Alex on the same team*
 
-**[Cecilia Fadul](https://www.linkedin.com/in/ceciliafadul/)**  
+> I worked closely with Alex at Kwalee as we were both Technical Product Managers for our specific product portfolios. Alex was dealt a difficult hand where he had to keep up with constant advancements of Advertising Technology so that we could vertically integrate the tech stack rather than relying on expensive 3rd parties which were effectively monopolies. Alex’s ability to navigate such a high pressure and high learning curve product area was commendable. 
+>
+> His ability to navigate the unknowns, undertake effective discovery by visualising end to end current state processes, and linking them to the relevant data sources to bring forth evidence for the business case taught me how grounded he was. This also effectively ensured that the roadmap consistently supported commercially valuable opportunities, making effective trade-offs with senior leaders when securing investment for initiatives. 
+>
+> He was always someone I could rely on for guidance and mentorship regarding how to resolve product challenges. He is a team mate who I’d always work with again and his entrepreneurial nature will be an asset to any team and business.
+
+### [Miguel Pinto](https://www.linkedin.com/in/miguel-pinto-9a70033b0/)
+
+Lead UX/UI Designer @ Kwalee  
+*December 2, 2026, Miguel worked with Alex on the same team*
+
+> I had the pleasure of working closely with Alex Severino, and I can state with certainty that he is an exceptional Product Manager. I always felt a strong sense of alignment with him as a UX/UI designer because he understands how to set a clear strategic direction while honoring and appreciating the design process. Above all, he has a strong sense of integrity, a strong bond with his team, and a degree of emotional intelligence that uplifts everyone around him. An exceptional colleague and professional.
+
+### [Jelle (Jay) Lansdaal](https://www.linkedin.com/in/jelle-jay-lansdaal-bb3250107/)
+
+Sr Program Manager  
+*November 22, 2022, Jelle (Jay) worked with Alex on the same team*
+
+> Alex is above all a wonderful person to work with, but more specifically I've been impressed with his way of staying positive and energetic while under pressure, and using this to keep a team going in what could be a stressful situation otherwise. He's able to keep multiple boats afloat with what seems like no effort, and always keeps the deliverables in mind. I would happily be part of his team again. Great manager!
+
+### [Marios Theodorou](https://www.linkedin.com/in/marios-theodorou-31b71a255/)
+
+Data and BI Engineer at Kwalee  
+*November 19, 2026, Marios worked with Alex on the same team*
+
+> I worked with Alex at Kwalee, where we collaborated on Almada, our internal ad mediation platform.
+>
+> Alex was very good at bringing clarity and structure to a technically complex product. He took the time to understand the data, the systems involved and the needs of different teams, making sure that requirements and priorities were well understood.
+>
+> I particularly appreciated his approach to documentation, data tracking and communication. He was organised, thoughtful and always willing to discuss problems properly before deciding how to move forward.
+>
+> He understood the importance of reliable data for product decisions and worked well with both technical and business stakeholders.
+>
+> Alex was approachable, knowledgeable and easy to collaborate with. I enjoyed working with him and would happily do so again.
+
+### [Cecilia Fadul](https://www.linkedin.com/in/ceciliafadul/)
+
 Ad Monetisation | Driving Revenue Growth through Innovation  
 *November 16, 2026, Cecilia worked with Alex on the same team*
 
@@ -255,34 +242,3 @@ Ad Monetisation | Driving Revenue Growth through Innovation
 > I particularly valued the care he took to understand why something mattered before moving into solutions. This made our discussions productive as we worked together to shape priorities and connect product decisions with ad monetisation needs.
 >
 > He was approachable, collaborative and an absolute pleasure to have on the team!! I’d happily work with him again. :)
-
-</details>
-
-<details>
-<summary><strong>Jon Shaw</strong> — Transformation Director</summary>
-
-**[Jon Shaw](https://www.linkedin.com/in/jon-s-8324b112/)**  
-Transformation Director | PMO & Portfolio Leader | Business Operations | Operating Model Architecture | Strategy‑to‑Execution | Enterprise Delivery Systems | Tech, Gaming, FinTech, Retail  
-*November 16, 2026, Jon managed Alex directly*
-
-> I worked closely with Alex at Kwalee, where he was responsible for Almada, our in-house advertising mediation platform.
-> Almada was a technically complex product involving APIs, SDKs, multiple advertising networks and numerous stakeholders across engineering and the business. Alex was instrumental in driving its development, translating commercial requirements into product decisions and working closely with engineering teams to bring it all together. 
->
-> One of Alex's strengths is his ability to operate at the intersection of product, technology and business. He has a strong technical understanding, is comfortable navigating ambiguity and brings creativity and initiative to complex challenges.
->
-> He's particularly well suited to environments where products need to be built from the ground up, where there isn't always a clear playbook and where ownership and independent thinking really matter.
->
-> I'd happily recommend Alex for senior technical product leadership roles.
-
-</details>
-
-<details>
-<summary><strong>Jelle (Jay) Lansdaal</strong> — Sr Program Manager</summary>
-
-**[Jelle (Jay) Lansdaal](https://www.linkedin.com/in/jelle-jay-lansdaal-bb3250107/)**  
-Sr Program Manager  
-*November 22, 2022, Jelle (Jay) worked with Alex on the same team*
-
-> Alex is above all a wonderful person to work with, but more specifically I've been impressed with his way of staying positive and energetic while under pressure, and using this to keep a team going in what could be a stressful situation otherwise. He's able to keep multiple boats afloat with what seems like no effort, and always keeps the deliverables in mind. I would happily be part of his team again. Great manager!
-
-</details>
