@@ -1,6 +1,6 @@
 # Hi, I'm Alex 👋
 
-**Technical Product Lead | AI & ML Systems**  
+**AI & ML Technical Product Lead**  
 Hands-on Generative & Agentic AI · Technical Strategy · Engineering Leadership · Data Platforms & APIs · London, UK
 
 I define product and technical direction for complex software systems, lead multidisciplinary engineering delivery, and build products hands-on. My background spans AI systems, data platforms, APIs, SDKs, ad-tech infrastructure and 0-to-1 ventures.
