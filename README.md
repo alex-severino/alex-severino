@@ -15,7 +15,7 @@ My particular interest is designing and evaluating intelligent systems: retrieva
 
 [Browse the experiments, benchmarks and final reports](https://github.com/alex-severino/vivian-ai-research)
 
-I built **Vivian**, Giclée Club’s AI companion for art discovery and fine-art printing. It uses hybrid semantic and BM25 search, bounded tool calls, citation checks and execution traces. I used Vivian as the basis for three experiments on when extra model calls and orchestration improve results.
+Through Digitangels, I personally designed, implemented and shipped **Vivian**, Giclée Club’s AI companion for art discovery and fine-art printing, to TestFlight. Vivian extends the printing platform whose original engineering development I led. I built its hybrid semantic and BM25 retrieval, bounded tool calls, citation checks and execution traces, then ran three research experiments on when additional model calls and orchestration improve results.
 
 - **Retrieval and reranking.** Compared keyword, semantic and hybrid retrieval, cross-encoder reranking, query rewriting and abstention policies on a human-reviewed benchmark. Reranking lifted held-out Recall@5 from 0.78 to 0.84 but roughly doubled latency and refused answerable questions, so production kept hybrid search.
 - **Claim-level citation verification.** Tested whether cited passages supported individual claims, comparing a deterministic citation check, a local NLI model and an LLM judge (11/12 vs 6/12 on held-out claims). Filtering removed both unsupported units in a six-answer evaluation and also removed 9 of 24 supported units.
@@ -25,15 +25,15 @@ I built **Vivian**, Giclée Club’s AI companion for art discovery and fine-art
 
 [Explore the public implementation, tools and tests](https://github.com/alex-severino/gicleeclub-mcp)
 
-A Model Context Protocol server connecting AI assistants to artwork discovery, retrieval and print tooling. The desktop server exposes local file metadata validation and retrieval; the remote server exposes public gallery and print-size tools without accepting uploads or making embedding calls.
+I personally built and tested this Model Context Protocol server connecting AI assistants to artwork discovery, retrieval and print tooling. The desktop server exposes local file metadata validation and retrieval; the remote server exposes public gallery and print-size tools without accepting uploads or making embedding calls.
 
 **Design principle:** deterministic checks decide, the assistant explains, and a human reviews. The implementation separates local file access from remote tools, bounds access to engine capabilities and includes runnable tests and examples.
 
-### 🧩 Digitangels: product advisory & development
+### 🧩 Digitangels: applied AI & technical delivery
 
-**Product Strategy · Agentic AI · API Integration · Digital Product Development**
+**Technical Direction · Applied AI · API Integration · Hands-on Software Development**
 
-Independent brand, design and digital product consultancy. I lead product and technical direction, commercial validation, implementation and delivery, including personally building and shipping software.
+Independent brand, design and digital product consultancy. I lead product and technical direction for clients. For Giclée Club, I extended the platform I previously led through hands-on AI development, personally building and shipping Vivian and its related tooling.
 
 Designed, built and tested a **tool-calling AI preflight agent** using live OpenAI APIs, combining deterministic validation, evidence-based recommendations and human-review safeguards.
 
@@ -61,7 +61,7 @@ Personally built in Unity/C#, using Claude Code and Cursor to accelerate develop
  
 *Game source is private.*
  
-## 💻 More things I've built
+## 💻 More projects I've built or led
  
 | Project | Description | Links |
 |---|---|---|
@@ -69,12 +69,12 @@ Personally built in Unity/C#, using Claude Code and Cursor to accelerate develop
 | **Digitangels** | Website for an independent brand, design and digital product consultancy, built with Next.js. | [Website](https://digitangels.com) · [Code](https://github.com/alex-severino/digitangels) |
 | **Designwise** | Digital design education experience within the Digitangels platform. | [Website](https://designwise.digitangels.com) |
 | **Not All Beige** | Digital presence for a London interior design practice, featuring portfolio, services and a curated colour palette. | [Website](https://notallbeige.com) · [Code](https://github.com/alex-severino/notallbeige) |
-| **Giclée Club** | Fine-art printing platform built with Next.js, React and TypeScript, featuring browser-based artwork preflight, metadata validation and compatible print-size calculations. | [Website](https://www.gicleeclub.com) |
+| **Giclée Club** | Fine-art printing platform featuring browser-based artwork preflight, metadata validation and print-size calculations. Led development of the original product and later personally built its AI extensions through Digitangels. | [Website](https://www.gicleeclub.com) |
  
 ## 🧠 Technical product & engineering leadership
  
 **Digitangels: Co-Founder & Product Advisor — AI Systems & Technical Delivery**  
-Lead product and technical direction, from product discovery and commercial validation through hands-on AI and software implementation and delivery.
+Lead product and technical direction for clients. For Giclée Club, I extended the original platform with AI capabilities that I personally designed, implemented, tested and shipped, including Vivian and its public MCP tooling.
  
 **Studio Betonika: Founder, Technical Product Manager & Product Builder (2025 - 2026)**  
 Directed 0-to-1 product development and owned architecture, implementation, UX and delivery, personally building and shipping Dvor through an AI-assisted development workflow.
@@ -86,7 +86,7 @@ Owned product strategy and technical direction for Almada, a proprietary ad-medi
 Directed product development for an EV-charging platform spanning mobile applications, operational systems and third-party OCPI API integrations, leading multidisciplinary delivery and reporting to C-level leadership.
  
 **Giclée Club: Founding Technical Product Manager — Preflight & ML Systems (2019 - 2022)**  
-Owned product direction for a white-label fine-art printing platform and directed development of an automated artwork preflight pipeline: rules-based print checks, OpenCV image analysis and CLIP-assisted classification, with human review retained for high-value orders.
+Defined strategy, roadmap and customer requirements for a white-label fine-art printing platform. Directed the engineering team's development and launch of the browser-based preflight engine and led engineering delivery of its automated pipeline: deterministic print checks, OpenCV image analysis and later CLIP-assisted classification, retaining human review for high-value orders.
  
 ## ⚙️ How I build
  
