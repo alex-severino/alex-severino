@@ -73,7 +73,7 @@ Personally built in Unity/C#, using Claude Code and Cursor to accelerate develop
  
 ## 🧠 Technical product & engineering leadership
  
-**Digitangels: Co-Founder & Product Advisor — AI Systems & Technical Delivery**  
+**Digitangels: Co-Founder | AI & Technical Product Advisor**  
 Lead product and technical direction for clients. For Giclée Club, I extended the original platform with AI capabilities that I personally designed, implemented, tested and shipped, including Vivian and its public MCP tooling.
  
 **Studio Betonika: Founder, Technical Product Manager & Product Builder (2025 - 2026)**  
