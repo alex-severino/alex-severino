@@ -1,7 +1,7 @@
 # Hi, I'm Alex 👋
 
 **AI & ML Technical Product Lead**  
-Hands-on Generative & Agentic AI · Technical Strategy · Engineering Leadership · Data Platforms & APIs · London, UK
+Hands-on Generative & Agentic AI · Product Strategy · Engineering Delivery · Data Platforms & APIs · London, UK
 
 I define product and technical direction for complex software systems, lead multidisciplinary engineering delivery, and build products hands-on. My background spans AI systems, data platforms, APIs, SDKs, ad-tech infrastructure and 0-to-1 ventures.
 
@@ -13,7 +13,7 @@ My particular interest is designing and evaluating intelligent systems: retrieva
 
 - **[Featured projects](#featured-projects)** — [Vivian AI Research](#vivian-ai-research) · [Giclée Club MCP server](#giclee-mcp-server) · [Digitangels](#digitangels-applied-ai) · [Lovelace Brief](#lovelace-brief) · [Dvor](#dvor)
 - **[More projects](#more-projects)** — [Studio Betonika](#project-studio-betonika) · [Digitangels](#project-digitangels) · [Designwise](#project-designwise) · [Not All Beige](#project-not-all-beige) · [Giclée Club](#project-giclee-club)
-- **[Technical product & engineering leadership](#technical-leadership)** — [Digitangels](#leadership-digitangels) · [Studio Betonika](#leadership-studio-betonika) · [Kwalee](#leadership-kwalee) · [QRID / MultiTankcard](#leadership-multitankcard) · [Giclée Club](#leadership-giclee-club)
+- **[Product strategy & technical delivery](#technical-leadership)** — [Digitangels](#leadership-digitangels) · [Studio Betonika](#leadership-studio-betonika) · [Kwalee](#leadership-kwalee) · [QRID / MultiTankcard](#leadership-multitankcard) · [Giclée Club](#leadership-giclee-club)
 - **[How I build](#how-i-build)** — [Technical toolkit](#how-i-build-today) · [Platforms, data & analytics](#platforms-data-analytics) · [Earlier full-stack work](#earlier-full-stack) · [Technical product approach](#technical-product-approach)
 - **[Testimonials](#testimonials)** — [Pedro Caria](#testimonial-pedro-caria) · [Jon Shaw](#testimonial-jon-shaw) · [Krishna Kotecha](#testimonial-krishna-kotecha) · [Harry Lang](#testimonial-harry-lang) · [David Giraldo](#testimonial-david-giraldo) · [Rahul Jadhav](#testimonial-rahul-jadhav) · [Alankrith Shankar (MBA)](#testimonial-alankrith-shankar-mba) · [Miguel Pinto](#testimonial-miguel-pinto) · [Jelle (Jay) Lansdaal](#testimonial-jelle-jay-lansdaal) · [Marios Theodorou](#testimonial-marios-theodorou) · [Cecilia Fadul](#testimonial-cecilia-fadul)
 
@@ -95,7 +95,7 @@ Personally built in Unity/C#, using Claude Code and Cursor to accelerate develop
  
 <a name="technical-leadership"></a>
 
-## 🧠 Technical product & engineering leadership
+## 🧠 Product strategy & technical delivery
  
 <a name="leadership-digitangels"></a>
 
@@ -109,7 +109,7 @@ Directed 0-to-1 product development and owned architecture, implementation, UX a
  
 <a name="leadership-kwalee"></a>
 
-**Kwalee: Technical Product Manager — Platform & Engineering Leadership (2023 - 2025)**  
+**Kwalee: Technical Product Manager — Platform Strategy & Engineering Delivery (2023 - 2025)**  
 Owned product strategy and technical direction for Almada, a proprietary ad-mediation platform spanning APIs, SDKs, infrastructure and integrations across a 21-network advertising ecosystem. Led engineering delivery and strategic investment in OpenRTB, working directly with executive leadership.
  
 <a name="leadership-multitankcard"></a>
@@ -153,7 +153,7 @@ Angular, Vue, Node.js/Express, GraphQL and WebSockets.
 
 **Technical product approach:** own product direction and technical trade-offs, lead delivery with engineering, validate assumptions through experiments, and keep reliability, cost and commercial outcomes explicit.
  
-I want to work on technically demanding systems where **product strategy, engineering leadership and hands-on building are integral to the role**.
+I want to work on technically demanding systems where **product strategy, technical decision-making and hands-on building are integral to the role**.
  
 ---
  
