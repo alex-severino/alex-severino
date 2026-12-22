@@ -16,13 +16,7 @@ My particular interest is designing and evaluating intelligent systems: retrieva
 
 ## Index
 
-- **[Featured projects](#featured-projects)** — [Vivian AI Research](#vivian-ai-research) · [Giclée Club MCP server](#giclee-mcp-server) · [Digitangels](#digitangels-applied-ai) · [Lovelace Brief](#lovelace-brief) · [Dvor](#dvor)
-- **[More projects](#more-projects)** — [Studio Betonika](#project-studio-betonika) · [Digitangels](#project-digitangels) · [Designwise](#project-designwise) · [Not All Beige](#project-not-all-beige) · [Giclée Club](#project-giclee-club)
-- **[Product strategy & technical delivery](#technical-leadership)** — [Digitangels](#leadership-digitangels) · [Studio Betonika](#leadership-studio-betonika) · [Kwalee](#leadership-kwalee) · [QRID / MultiTankcard](#leadership-multitankcard) · [Giclée Club](#leadership-giclee-club)
-- **[How I build](#how-i-build)** — [Technical toolkit](#how-i-build-today) · [Platforms, data & analytics](#platforms-data-analytics) · [Earlier full-stack work](#earlier-full-stack) · [Technical product approach](#technical-product-approach)
-- **[Testimonials](#testimonials)** — [Pedro Caria](#testimonial-pedro-caria) · [Jon Shaw](#testimonial-jon-shaw) · [Krishna Kotecha](#testimonial-krishna-kotecha) · [Harry Lang](#testimonial-harry-lang) · [David Giraldo](#testimonial-david-giraldo) · [Rahul Jadhav](#testimonial-rahul-jadhav) · [Alankrith Shankar (MBA)](#testimonial-alankrith-shankar-mba) · [Miguel Pinto](#testimonial-miguel-pinto) · [Jelle (Jay) Lansdaal](#testimonial-jelle-jay-lansdaal) · [Marios Theodorou](#testimonial-marios-theodorou) · [Cecilia Fadul](#testimonial-cecilia-fadul)
-
-- **[Speaking, podcast & mentorship](#speaking)** — [BeMore](#speaking) · [Women in Games](#speaking) · [She Shapes](#speaking)
+[Featured projects](#featured-projects) · [More projects](#more-projects) · [Experience](#technical-leadership) · [Tech stack](#how-i-build) · [Speaking & mentorship](#speaking) · [Testimonials](#testimonials)
 
 <a name="featured-projects"></a>
 
