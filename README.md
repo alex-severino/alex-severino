@@ -1,4 +1,4 @@
-# [Visit my full portfolio — alex-severino.github.io](https://alex-severino.github.io/)
+**Portfolio:** [alex-severino.github.io](https://alex-severino.github.io/)
 
 # Alex Severino
 
