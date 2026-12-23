@@ -34,9 +34,21 @@ Through Digitangels, I personally designed, implemented and shipped **Vivian**, 
 - **Claim-level citation verification.** Tested whether cited passages supported individual claims, comparing a deterministic citation check, a local NLI model and an LLM judge (11/12 vs 6/12 on held-out claims). Filtering removed both unsupported units in a six-answer evaluation and also removed 9 of 24 supported units.
 - **Agent orchestration.** Compared standard RAG, deterministic workflows, model-driven agents and a hybrid. All four scored 5/8 on the strict held-out rubric, with known scorer limitations. The model-driven agent cost 2.3× as much per run on average as standard RAG, so I recommended the simpler path for routine queries.
 
+<a name="preflight-evaluation-lab"></a>
+
+### 🧪 Preflight Engine Evaluation Lab
+
+[Read the final report, frozen benchmark and raw results](https://github.com/alex-severino/preflight-engine-research/blob/main/FINAL_REPORT.md)
+
+The Preflight engine is Giclée Club’s browser-based file checker, a product in its own right that Vivian can also call as a tool. I benchmarked the production engine, the same engine with a live GPT-6 Luna investigation agent, and a blinded, timed studio specialist on 80 frozen synthetic print files covering 16 defect types.
+
+- **Deterministic detection.** Found 62/62 planted defects with zero false findings, calculated effective PPI exactly on all 72 applicable files and took a median 1.9 ms per file.
+- **LLM hybrid.** Matched every objective decision and added guidance and clarifying questions for USD 0.035 across 206 metered requests under a USD 5 spending stop, so the code decides and the model explains.
+- **Blinded specialist baseline.** Reached the same findings on 20 of 20 unseen files and 19 of 20 routes under the studio’s own policy, at a median 28.6 s per file. Aligning production routing with that policy is a configuration change, not a detection change.
+
 <a name="giclee-mcp-server"></a>
 
-### 🔌 Giclée Club MCP server
+### 🔌 Vivian MCP server
 
 [Explore the public implementation, tools and tests](https://github.com/alex-severino/gicleeclub-mcp)
 
@@ -169,19 +181,23 @@ I want to work on technically demanding systems where **product strategy, techni
 - [Mastering the Modern Workspace: Insights on Job Seeking and Remote Working](https://www.youtube.com/watch?v=rT9QHccIGQs) — Women in Games Careers Expo
 - [AMA Booth: Management and Applying for Jobs](https://www.youtube.com/watch?v=biMcnjRrITQ) — Women in Games Careers Expo
 - **She Shapes podcast:** [Shanda Hancock](https://open.spotify.com/episode/2MndfqToSF8zQmd6gyRlFQ) · [Parvathy Ashok](https://open.spotify.com/episode/2jsddmFjszE5hRQOCxzPj7)
-- [Official speaker cards and more](https://alex-severino.github.io/#speaking) · [Mentorship testimonials](https://alex-severino.github.io/#mentorship)
+- [Official speaker cards and more](https://alex-severino.github.io/#speaking) · [Mentee testimonials](#mentees)
 
 <a name="testimonials"></a>
 
 ## 💬 Testimonials
 
-Testimonials from former colleagues and leaders on LinkedIn.
+From former colleagues and leaders on LinkedIn, and from product managers and career-changers I mentored through ADPList. Select a name to read the full testimonial.
+
+<a name="colleagues"></a>
+
+### Colleagues and leaders
 
 <a name="testimonial-pedro-caria"></a>
+<details>
+<summary><b>Pedro Caria</b> · CTO at Kwalee</summary>
 
-### [Pedro Caria](https://www.linkedin.com/in/pedro-caria-85353913/)
-
-CTO at Kwalee  
+**[Pedro Caria](https://www.linkedin.com/in/pedro-caria-85353913/)** · CTO at Kwalee  
 *November 26, 2026, Pedro was senior to Alex but didn’t manage Alex directly*
 
 > I had the pleasure of working closely with Alex Severino during the development of a complex new mediation platform. Alex stepped into the project at a critical inflection point, the base architecture was built, and the core technology was proven, but we needed someone to establish clear product priorities and drive the platform’s development, balancing feature requirements and performance improvements across multiple teams.
@@ -190,11 +206,13 @@ CTO at Kwalee
 >
 > Alex excelled at bridging the gap between our technical teams and our business stakeholders. He brought clarity, structure, and momentum to a high-stakes environment, ensuring everyone stayed aligned. Any organization looking for a sharp, resilient Technical Product Manager who can handle complex architectures, drive product development, and navigate delicate stakeholder dynamics would be lucky to have him.
 
+</details>
+
 <a name="testimonial-jon-shaw"></a>
+<details>
+<summary><b>Jon Shaw</b> · Program Manager at Kwalee</summary>
 
-### [Jon Shaw](https://www.linkedin.com/in/jon-s-8324b112/)
-
-Program Manager at Kwalee  
+**[Jon Shaw](https://www.linkedin.com/in/jon-s-8324b112/)** · Program Manager at Kwalee  
 *November 16, 2026, Jon managed Alex directly*
 
 > I worked closely with Alex at Kwalee, where he was responsible for Almada, our in-house advertising mediation platform.
@@ -206,11 +224,13 @@ Program Manager at Kwalee
 >
 > I'd happily recommend Alex for senior technical product leadership roles.
 
+</details>
+
 <a name="testimonial-krishna-kotecha"></a>
+<details>
+<summary><b>Krishna Kotecha</b> · VP of IT at Kwalee</summary>
 
-### [Krishna Kotecha](https://www.linkedin.com/in/krishnakotecha/)
-
-VP of IT at Kwalee  
+**[Krishna Kotecha](https://www.linkedin.com/in/krishnakotecha/)** · VP of IT at Kwalee  
 *November 16, 2026, Krishna was senior to Alex but didn’t manage Alex directly*
 
 > I worked closely with Alex at Kwalee during my time as Vice President of Information Technology, particularly on technical product initiatives.
@@ -223,20 +243,24 @@ VP of IT at Kwalee
 >
 > I enjoyed working with Alex and would happily do so again.
 
+</details>
+
 <a name="testimonial-harry-lang"></a>
+<details>
+<summary><b>Harry Lang</b> · VP of Marketing at Kwalee</summary>
 
-### [Harry Lang](https://www.linkedin.com/in/mrharrylang/)
-
-VP of Marketing at Kwalee  
+**[Harry Lang](https://www.linkedin.com/in/mrharrylang/)** · VP of Marketing at Kwalee  
 *December 1, 2026, Harry was senior to Alex but didn’t manage Alex directly*
 
 > Alex was an extremely capable product manager at Kwalee while I worked there. He led product management for the Almada project, Kwalee's proprietary ad mediation platform, and managed and communicated extremely effectively. He's a thorough and personable professional.
 
+</details>
+
 <a name="testimonial-david-giraldo"></a>
+<details>
+<summary><b>David Giraldo</b> · Senior Manager of Mobile SDK at Kwalee</summary>
 
-### [David Giraldo](https://www.linkedin.com/in/david-giraldo-609682108/)
-
-Senior Manager of Mobile SDK at Kwalee | Leading Innovation in Software Engineering | 10+ Years of Expertise  
+**[David Giraldo](https://www.linkedin.com/in/david-giraldo-609682108/)** · Senior Manager of Mobile SDK at Kwalee | Leading Innovation in Software Engineering | 10+ Years of Expertise  
 *November 25, 2026, David worked with Alex on the same team*
 
 > I worked with Alex on the same team at Kwalee, where he was Technical Product Manager for Almada — our in-house ad mediation platform — while I led the Mobile SDK side.
@@ -247,11 +271,13 @@ Senior Manager of Mobile SDK at Kwalee | Leading Innovation in Software Engineer
 >
 > If you need a hands-on technical product leader for engineering platforms, APIs, or AI-enabled products — especially someone who can go deep with engineers and still own the product outcome — Alex is an outstanding choice. I’d gladly work with him again.
 
+</details>
+
 <a name="testimonial-rahul-jadhav"></a>
+<details>
+<summary><b>Rahul Jadhav</b> · AI Architect</summary>
 
-### [Rahul Jadhav](https://www.linkedin.com/in/rahul-jadhav/)
-
-AI Architect | Solution Architect | Python, AWS, Microservices | AWS Certified Solutions Architect | AWS Certified Generative AI Developer | AWS Certified DevOps Professional  
+**[Rahul Jadhav](https://www.linkedin.com/in/rahul-jadhav/)** · AI Architect | Solution Architect | Python, AWS, Microservices | AWS Certified Solutions Architect | AWS Certified Generative AI Developer | AWS Certified DevOps Professional  
 *November 16, 2026, Rahul worked with Alex on the same team*
 
 > I worked with Alex at Kwalee on our in-house strategically important platform for a game studio.
@@ -262,11 +288,13 @@ AI Architect | Solution Architect | Python, AWS, Microservices | AWS Certified S
 >
 > I appreciated his practical approach and his ability to keep the product moving while respecting the technical realities of the project.
 
+</details>
+
 <a name="testimonial-alankrith-shankar-mba"></a>
+<details>
+<summary><b>Alankrith Shankar (MBA)</b> · Technical Product Leader</summary>
 
-### [Alankrith Shankar (MBA)](https://www.linkedin.com/in/alankrith-shankar/)
-
-Technical Product Leader | AI, Connected Platforms, Data, APIs & Integrations | Product Strategy & Technical Delivery  
+**[Alankrith Shankar (MBA)](https://www.linkedin.com/in/alankrith-shankar/)** · Technical Product Leader | AI, Connected Platforms, Data, APIs & Integrations | Product Strategy & Technical Delivery  
 *November 16, 2026, Alankrith worked with Alex on the same team*
 
 > I worked closely with Alex at Kwalee as we were both Technical Product Managers for our specific product portfolios. Alex was dealt a difficult hand where he had to keep up with constant advancements of Advertising Technology so that we could vertically integrate the tech stack rather than relying on expensive 3rd parties which were effectively monopolies. Alex’s ability to navigate such a high pressure and high learning curve product area was commendable. 
@@ -275,29 +303,35 @@ Technical Product Leader | AI, Connected Platforms, Data, APIs & Integrations | 
 >
 > He was always someone I could rely on for guidance and mentorship regarding how to resolve product challenges. He is a team mate who I’d always work with again and his entrepreneurial nature will be an asset to any team and business.
 
+</details>
+
 <a name="testimonial-miguel-pinto"></a>
+<details>
+<summary><b>Miguel Pinto</b> · Lead UX/UI Designer @ Kwalee</summary>
 
-### [Miguel Pinto](https://www.linkedin.com/in/miguel-pinto-9a70033b0/)
-
-Lead UX/UI Designer @ Kwalee  
+**[Miguel Pinto](https://www.linkedin.com/in/miguel-pinto-9a70033b0/)** · Lead UX/UI Designer @ Kwalee  
 *December 2, 2026, Miguel worked with Alex on the same team*
 
 > I had the pleasure of working closely with Alex Severino, and I can state with certainty that he is an exceptional Product Manager. I always felt a strong sense of alignment with him as a UX/UI designer because he understands how to set a clear strategic direction while honoring and appreciating the design process. Above all, he has a strong sense of integrity, a strong bond with his team, and a degree of emotional intelligence that uplifts everyone around him. An exceptional colleague and professional.
 
+</details>
+
 <a name="testimonial-jelle-jay-lansdaal"></a>
+<details>
+<summary><b>Jelle (Jay) Lansdaal</b> · Senior Program Manager at Microsoft</summary>
 
-### [Jelle (Jay) Lansdaal](https://www.linkedin.com/in/jelle-jay-lansdaal-bb3250107/)
-
-Senior Program Manager at Microsoft  
+**[Jelle (Jay) Lansdaal](https://www.linkedin.com/in/jelle-jay-lansdaal-bb3250107/)** · Senior Program Manager at Microsoft  
 *November 22, 2022, Jelle (Jay) worked with Alex on the same team*
 
 > Alex is above all a wonderful person to work with, but more specifically I've been impressed with his way of staying positive and energetic while under pressure, and using this to keep a team going in what could be a stressful situation otherwise. He's able to keep multiple boats afloat with what seems like no effort, and always keeps the deliverables in mind. I would happily be part of his team again. Great manager!
 
+</details>
+
 <a name="testimonial-marios-theodorou"></a>
+<details>
+<summary><b>Marios Theodorou</b> · Data and BI Engineer at Kwalee</summary>
 
-### [Marios Theodorou](https://www.linkedin.com/in/marios-theodorou-31b71a255/)
-
-Data and BI Engineer at Kwalee  
+**[Marios Theodorou](https://www.linkedin.com/in/marios-theodorou-31b71a255/)** · Data and BI Engineer at Kwalee  
 *November 19, 2026, Marios worked with Alex on the same team*
 
 > I worked with Alex at Kwalee, where we collaborated on Almada, our internal ad mediation platform.
@@ -310,11 +344,13 @@ Data and BI Engineer at Kwalee
 >
 > Alex was approachable, knowledgeable and easy to collaborate with. I enjoyed working with him and would happily do so again.
 
+</details>
+
 <a name="testimonial-cecilia-fadul"></a>
+<details>
+<summary><b>Cecilia Fadul</b> · Head of Ad Monetisation at Kwalee</summary>
 
-### [Cecilia Fadul](https://www.linkedin.com/in/ceciliafadul/)
-
-Head of Ad Monetisation at Kwalee  
+**[Cecilia Fadul](https://www.linkedin.com/in/ceciliafadul/)** · Head of Ad Monetisation at Kwalee  
 *November 16, 2026, Cecilia worked with Alex on the same team*
 
 > I had Alex on my team as a Product Manager, working together on an in-house ad mediation platform. He brought a high level of organisation to our work and made a real effort to understand the product in depth, along with the needs of the people using it!
@@ -322,3 +358,69 @@ Head of Ad Monetisation at Kwalee
 > I particularly valued the care he took to understand why something mattered before moving into solutions. This made our discussions productive as we worked together to shape priorities and connect product decisions with ad monetisation needs.
 >
 > He was approachable, collaborative and an absolute pleasure to have on the team!! I’d happily work with him again. :)
+
+</details>
+
+<a name="mentees"></a>
+
+### Mentees
+
+<a name="mentee-sahand-sorouri"></a>
+<details>
+<summary><b>Sahand Sorouri</b> · Product Manager</summary>
+
+*Mentored through ADPList*
+
+> Alex’s adept approach to mentorship shone through as he skillfully posed insightful questions, actively listened to my concerns, and remained approachable, kind, and encouraging throughout our interaction. Despite the distance of over 5,000 kilometers, the impact of our meeting was profound. It left me feeling immensely encouraged and motivated in my job search journey. Alex’s guidance has been instrumental, and I am truly grateful for the opportunity to learn from him.
+
+</details>
+
+<a name="mentee-neha-singla"></a>
+<details>
+<summary><b>Neha Singla</b> · Subject Matter Expert at Elsevier</summary>
+
+*Mentored through ADPList*
+
+> I had an enriching experience with Alex as my mentor, which significantly bolstered my confidence as I embarked on the path of Product Management. His practical advice and candid sharing of professional anecdotes allowed me to deeply engage with the intricacies of this field. Beyond his technical expertise, I truly appreciated his kind and patient demeanor as a listener. I am genuinely thankful for his guidance and would enthusiastically recommend him to anyone seeking career advice.
+
+</details>
+
+<a name="mentee-dario-salina"></a>
+<details>
+<summary><b>Dario Salina</b> · Frontend Developer at 24i Media</summary>
+
+*Mentored through ADPList*
+
+> Transitioning from software development to product management can be daunting, but my mentoring session turned out to be a game-changer. Alex totally got where I was coming from and laid out the roadmap with clarity and empathy. He didn’t just talk theory; he shared real-life stories that made the whole product management gig seem less intimidating. Besides solid and practical tips, Alex filled me up with motivation about this new possible chapter.
+
+</details>
+
+<a name="mentee-eduard-ernest-pastor"></a>
+<details>
+<summary><b>Eduard-Ernest Pastor</b> · Data Science & Research Consultant at King’s College & City University London</summary>
+
+*Mentored through ADPList*
+
+> Wasn’t sure what to expect, but we had an impactful meeting. Alex was focused and understood my position and gave me clear, objective feedback. Alex has both expertise and clear understanding of different mentorship positions.
+
+</details>
+
+<a name="mentee-hamidreza-javadizadeh"></a>
+<details>
+<summary><b>Hamidreza Javadizadeh</b> · Senior Product Manager at TAPSI</summary>
+
+*Mentored through ADPList*
+
+> Very positive, honest, and a great active listener. The whole package is exactly what you expect from a perfect mentor.
+
+</details>
+
+<a name="mentee-ajay-deepak"></a>
+<details>
+<summary><b>Ajay Deepak</b> · Product Manager at BlockFi</summary>
+
+*Mentored through ADPList*
+
+> Alex was able to give great insights for me on my queries which helped a lot and displayed his expertise as a PM.
+
+</details>
