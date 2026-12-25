@@ -6,11 +6,17 @@
 **AI & ML Technical Product Lead**  
 Hands-on Generative & Agentic AI · Product Strategy · Engineering Delivery · Data Platforms & APIs · London, UK
 
-I define product and technical direction for complex software systems, lead multidisciplinary engineering delivery, and build products hands-on. My background spans AI systems, data platforms, APIs, SDKs, ad-tech infrastructure and 0-to-1 ventures.
+I lead AI and ML products from first idea to production, with one question at the centre: is this worth building, and what will it cost to run? I combine product strategy, technical judgement and hands-on implementation, so decisions are tested with working prototypes and real numbers before engineering time is committed. My work spans generative and agentic AI, machine learning, retrieval, data platforms, APIs and applied experimentation.
 
-I work directly with executive leadership on strategic investment, architecture trade-offs and commercial outcomes. I also implement, debug, test and ship software myself, using AI-assisted development where it makes sense.
+I work best with small, high-output teams, turning manual, people-heavy processes into repeatable products that improve quality, reliability and margin.
 
-My particular interest is designing and evaluating intelligent systems: retrieval, tool-using agents, verification and orchestration. I use reviewed benchmarks and held-out evaluations to determine whether added complexity earns its place in quality, latency and cost.
+At Digitangels, I advise on technical strategy and build AI systems directly. I designed, implemented and shipped Vivian, an AI companion for art discovery and fine-art printing, to TestFlight. It uses hybrid retrieval (BM25 and semantic embeddings), bounded tool execution, claim-level citation verification and evaluation, and it went from 12/22 to 22/22 on its golden set at about $0.0022 per answer. I ran controlled experiments to find where extra model calls pay off; one showed an agent loop cost 2.3 times more for the same result. I also built a print preflight agent and public MCP server, and benchmarked the preflight engine: deterministic code caught all 62 planted defects, and the model explains rather than decides.
+
+Previously, at Giclée Club, I defined platform strategy and directed engineering delivery of a print preflight system combining deterministic validation and machine learning. At Kwalee, I led a five-person engineering team on an ad-mediation platform spanning 21 ad-network partners. A controlled experiment showed a 34% lift in ad revenue per daily active user, and bringing delivery in-house cut associated operating costs by around 66%.
+
+At Studio Betonika, I built and released an original Unity/C# game in under six months, owning implementation, debugging and technical decisions.
+
+I'm looking to lead technically ambitious AI and ML products, from research and architecture through experimentation, delivery and deployment.
 
 [Download CV (PDF)](https://alex-severino.github.io/Alex-Severino-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/alexseverinowork/)
 
