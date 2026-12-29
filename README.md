@@ -12,7 +12,7 @@ I work best with small, high-output teams, turning manual, people-heavy processe
 
 At Digitangels, I advise on technical strategy and build AI systems directly. I designed, implemented and shipped Vivian, an AI companion for art discovery and fine-art printing, to TestFlight. It uses hybrid retrieval (BM25 and semantic embeddings), bounded tool execution, claim-level citation verification and evaluation, and it went from 12/22 to 22/22 on its golden set at about $0.0022 per answer. I ran controlled experiments to find where extra model calls pay off; one showed an agent loop cost 2.3 times more for the same result. I also built a print preflight agent and public MCP server, and benchmarked the preflight engine: deterministic code caught all 62 planted defects, and the model explains rather than decides.
 
-Previously, at Giclée Club, I defined platform strategy and directed engineering delivery of a print preflight system combining deterministic validation and machine learning. At Kwalee, I led a five-person engineering team on an ad-mediation platform spanning 21 ad-network partners. A controlled experiment showed a 34% lift in ad revenue per daily active user, and bringing delivery in-house cut associated operating costs by around 66%.
+Previously, at Giclée Club, I defined platform strategy and directed engineering delivery of a print preflight system combining deterministic validation and machine learning. At Kwalee, I owned the roadmap and technical product delivery for an in-house ad-mediation platform, leading cross-functional engineering delivery and evidence-led release decisions as the product progressed into production.
 
 At Studio Betonika, I built and released an original Unity/C# game in under six months, owning implementation, debugging and technical decisions.
 
@@ -129,7 +129,7 @@ Directed 0-to-1 product development and owned architecture, implementation, UX a
 <a name="leadership-kwalee"></a>
 
 **Kwalee: Technical Product Manager — Platform Strategy & Engineering Delivery (2023 - 2025)**  
-Owned product strategy and technical direction for Almada, a proprietary ad-mediation platform spanning APIs, SDKs, infrastructure and integrations across a 21-network advertising ecosystem. Led engineering delivery and strategic investment in OpenRTB, working directly with executive leadership. Controlled testing showed a 34% lift in ad revenue per daily active user; insourcing cut associated operating costs by around 66%.
+Owned product strategy and technical direction for Almada, an in-house ad-mediation platform spanning APIs, SDKs, bidding workflows and external integrations. Led cross-functional delivery, personally approving priorities, integrations and release decisions within my remit, guided by experimentation, business value and platform stability.
  
 <a name="leadership-multitankcard"></a>
 
